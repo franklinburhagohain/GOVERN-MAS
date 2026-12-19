@@ -1,0 +1,82 @@
+[
+  {
+    "id": "qwen25_3b",
+    "repo_id": "Qwen/Qwen2.5-3B-Instruct",
+    "family": "Qwen2.5",
+    "params_b": 3.09,
+    "role_specialty": "generalist_coordinator",
+    "license": "Qwen-Research / Apache-2.0-style",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/qwen25_3b",
+    "disk_gb": 5.76
+  },
+  {
+    "id": "qwen25_coder_3b",
+    "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+    "family": "Qwen2.5-Coder",
+    "params_b": 3.09,
+    "role_specialty": "code_and_logic_specialist",
+    "license": "Apache-2.0",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/qwen25_coder_3b",
+    "disk_gb": 5.76
+  },
+  {
+    "id": "qwen3_1_7b",
+    "repo_id": "Qwen/Qwen3-1.7B",
+    "family": "Qwen3",
+    "params_b": 1.72,
+    "role_specialty": "reasoning_planner",
+    "license": "Apache-2.0",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/qwen3_1_7b",
+    "disk_gb": 3.8
+  },
+  {
+    "id": "phi4_mini",
+    "repo_id": "microsoft/Phi-4-mini-instruct",
+    "family": "Phi-4",
+    "params_b": 3.84,
+    "role_specialty": "analytical_auditor",
+    "license": "MIT",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/phi4_mini",
+    "disk_gb": 7.17
+  },
+  {
+    "id": "granite32_2b",
+    "repo_id": "ibm-granite/granite-3.2-2b-instruct",
+    "family": "Granite-3.2",
+    "params_b": 2.53,
+    "role_specialty": "safety_and_policy_supervisor",
+    "license": "Apache-2.0",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/granite32_2b",
+    "disk_gb": 4.72
+  },
+  {
+    "id": "smollm2_1_7b",
+    "repo_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "family": "SmolLM2",
+    "params_b": 1.71,
+    "role_specialty": "compact_executor",
+    "license": "Apache-2.0",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/smollm2_1_7b",
+    "disk_gb": 3.19
+  },
+  {
+    "id": "deepseek_r1_1_5b",
+    "repo_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+    "family": "DeepSeek-R1-Distill",
+    "params_b": 1.78,
+    "role_specialty": "chain_of_thought_solver",
+    "license": "MIT",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/deepseek_r1_1_5b",
+    "disk_gb": 3.32
+  },
+  {
+    "id": "olmo2_1b",
+    "repo_id": "allenai/OLMo-2-0425-1B-Instruct",
+    "family": "OLMo-2",
+    "params_b": 1.48,
+    "role_specialty": "open_science_verifier",
+    "license": "Apache-2.0",
+    "local_path": "/fab3/rs/franklin.buragohain/Attention_GAN/agentic_AI/models/olmo2_1b",
+    "disk_gb": 2.77
+  }
+]
